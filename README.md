@@ -1,6 +1,9 @@
 📘 Student Broadsheet to Automated Report Card System
 Excel Automation Using VLOOKUP
-!{a display result}(pic1.png)
+
+![a display of results](pic1.png)
+![a display of results](pic2.png)
+
 
 📌 Project Overview
 
